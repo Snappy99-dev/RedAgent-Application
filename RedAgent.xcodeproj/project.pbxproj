@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		39793E9B283026EC00F0EAE7 /* EmptyGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39793E9A283026EC00F0EAE7 /* EmptyGridView.swift */; };
+		39793E9D283028DC00F0EAE7 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39793E9C283028DC00F0EAE7 /* DetailView.swift */; };
+		39793E9F2831740100F0EAE7 /* MotherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39793E9E2831740100F0EAE7 /* MotherView.swift */; };
+		39793EA22831759A00F0EAE7 /* ViewRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39793EA12831759A00F0EAE7 /* ViewRouter.swift */; };
+		39793EA528317A8F00F0EAE7 /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 39793EA428317A8F00F0EAE7 /* Inter-Bold.ttf */; };
+		39793EA728317AB100F0EAE7 /* Inter-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 39793EA628317AB100F0EAE7 /* Inter-Black.ttf */; };
+		39793EAB283241BA00F0EAE7 /* CollectionViewPagingLayout in Frameworks */ = {isa = PBXBuildFile; productRef = 39793EAA283241BA00F0EAE7 /* CollectionViewPagingLayout */; };
+		39793EB12832791400F0EAE7 /* Puzzle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39793EB02832791400F0EAE7 /* Puzzle.swift */; };
+		39D8004828300E3C00C729C3 /* RedAgentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D8004728300E3C00C729C3 /* RedAgentApp.swift */; };
+		39D8004A28300E3C00C729C3 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D8004928300E3C00C729C3 /* HomeView.swift */; };
+		39D8004C28300E4000C729C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39D8004B28300E4000C729C3 /* Assets.xcassets */; };
+		39D8004F28300E4000C729C3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39D8004E28300E4000C729C3 /* Preview Assets.xcassets */; };
+		39D8005828300E7D00C729C3 /* ImageEmbedGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D8005728300E7D00C729C3 /* ImageEmbedGridView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		39793E9A283026EC00F0EAE7 /* EmptyGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyGridView.swift; sourceTree = "<group>"; };
+		39793E9C283028DC00F0EAE7 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		39793E9E2831740100F0EAE7 /* MotherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotherView.swift; sourceTree = "<group>"; };
+		39793EA12831759A00F0EAE7 /* ViewRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewRouter.swift; sourceTree = "<group>"; };
+		39793EA428317A8F00F0EAE7 /* Inter-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Bold.ttf"; sourceTree = "<group>"; };
+		39793EA628317AB100F0EAE7 /* Inter-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Black.ttf"; sourceTree = "<group>"; };
+		39793EA828317ADA00F0EAE7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		39793EB02832791400F0EAE7 /* Puzzle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Puzzle.swift; sourceTree = "<group>"; };
+		39D8004428300E3C00C729C3 /* RedAgent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RedAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39D8004728300E3C00C729C3 /* RedAgentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedAgentApp.swift; sourceTree = "<group>"; };
+		39D8004928300E3C00C729C3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		39D8004B28300E4000C729C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		39D8004E28300E4000C729C3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		39D8005728300E7D00C729C3 /* ImageEmbedGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageEmbedGridView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		39D8004128300E3C00C729C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39793EAB283241BA00F0EAE7 /* CollectionViewPagingLayout in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		39793EA02831757C00F0EAE7 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				39793E9E2831740100F0EAE7 /* MotherView.swift */,
+				39793EA12831759A00F0EAE7 /* ViewRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		39793EA328317A8000F0EAE7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				39793EA428317A8F00F0EAE7 /* Inter-Bold.ttf */,
+				39793EA628317AB100F0EAE7 /* Inter-Black.ttf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		39793EAC283278B600F0EAE7 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				39793EAD283278C300F0EAE7 /* HomeView */,
+				39793EAE283278D900F0EAE7 /* DetailView */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		39793EAD283278C300F0EAE7 /* HomeView */ = {
+			isa = PBXGroup;
+			children = (
+				39D8004928300E3C00C729C3 /* HomeView.swift */,
+				39D8005728300E7D00C729C3 /* ImageEmbedGridView.swift */,
+			);
+			path = HomeView;
+			sourceTree = "<group>";
+		};
+		39793EAE283278D900F0EAE7 /* DetailView */ = {
+			isa = PBXGroup;
+			children = (
+				39793E9C283028DC00F0EAE7 /* DetailView.swift */,
+				39793E9A283026EC00F0EAE7 /* EmptyGridView.swift */,
+			);
+			path = DetailView;
+			sourceTree = "<group>";
+		};
+		39793EAF283278EE00F0EAE7 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				39793EB02832791400F0EAE7 /* Puzzle.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		39D8003B28300E3C00C729C3 = {
+			isa = PBXGroup;
+			children = (
+				39D8004628300E3C00C729C3 /* RedAgent */,
+				39D8004528300E3C00C729C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		39D8004528300E3C00C729C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39D8004428300E3C00C729C3 /* RedAgent.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		39D8004628300E3C00C729C3 /* RedAgent */ = {
+			isa = PBXGroup;
+			children = (
+				39793EAF283278EE00F0EAE7 /* Model */,
+				39793EAC283278B600F0EAE7 /* Screens */,
+				39793EA02831757C00F0EAE7 /* Router */,
+				39793EA328317A8000F0EAE7 /* Resources */,
+				39D8004728300E3C00C729C3 /* RedAgentApp.swift */,
+				39793EA828317ADA00F0EAE7 /* Info.plist */,
+				39D8004B28300E4000C729C3 /* Assets.xcassets */,
+				39D8004D28300E4000C729C3 /* Preview Content */,
+			);
+			path = RedAgent;
+			sourceTree = "<group>";
+		};
+		39D8004D28300E4000C729C3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				39D8004E28300E4000C729C3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39D8004328300E3C00C729C3 /* RedAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39D8005228300E4000C729C3 /* Build configuration list for PBXNativeTarget "RedAgent" */;
+			buildPhases = (
+				39D8004028300E3C00C729C3 /* Sources */,
+				39D8004128300E3C00C729C3 /* Frameworks */,
+				39D8004228300E3C00C729C3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RedAgent;
+			packageProductDependencies = (
+				39793EAA283241BA00F0EAE7 /* CollectionViewPagingLayout */,
+			);
+			productName = RedAgent;
+			productReference = 39D8004428300E3C00C729C3 /* RedAgent.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		39D8003C28300E3C00C729C3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					39D8004328300E3C00C729C3 = {
+						CreatedOnToolsVersion = 13.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 39D8003F28300E3C00C729C3 /* Build configuration list for PBXProject "RedAgent" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 39D8003B28300E3C00C729C3;
+			packageReferences = (
+				39793EA9283241BA00F0EAE7 /* XCRemoteSwiftPackageReference "CollectionViewPagingLayout" */,
+			);
+			productRefGroup = 39D8004528300E3C00C729C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39D8004328300E3C00C729C3 /* RedAgent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		39D8004228300E3C00C729C3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39793EA528317A8F00F0EAE7 /* Inter-Bold.ttf in Resources */,
+				39D8004F28300E4000C729C3 /* Preview Assets.xcassets in Resources */,
+				39D8004C28300E4000C729C3 /* Assets.xcassets in Resources */,
+				39793EA728317AB100F0EAE7 /* Inter-Black.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39D8004028300E3C00C729C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39D8004A28300E3C00C729C3 /* HomeView.swift in Sources */,
+				39793EB12832791400F0EAE7 /* Puzzle.swift in Sources */,
+				39793EA22831759A00F0EAE7 /* ViewRouter.swift in Sources */,
+				39793E9F2831740100F0EAE7 /* MotherView.swift in Sources */,
+				39D8004828300E3C00C729C3 /* RedAgentApp.swift in Sources */,
+				39793E9B283026EC00F0EAE7 /* EmptyGridView.swift in Sources */,
+				39793E9D283028DC00F0EAE7 /* DetailView.swift in Sources */,
+				39D8005828300E7D00C729C3 /* ImageEmbedGridView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		39D8005028300E4000C729C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		39D8005128300E4000C729C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		39D8005328300E4000C729C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RedAgent/Preview Content\"";
+				DEVELOPMENT_TEAM = U668A7N2BX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RedAgent/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.junaid.RedAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		39D8005428300E4000C729C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RedAgent/Preview Content\"";
+				DEVELOPMENT_TEAM = U668A7N2BX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RedAgent/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.junaid.RedAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39D8003F28300E3C00C729C3 /* Build configuration list for PBXProject "RedAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39D8005028300E4000C729C3 /* Debug */,
+				39D8005128300E4000C729C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39D8005228300E4000C729C3 /* Build configuration list for PBXNativeTarget "RedAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39D8005328300E4000C729C3 /* Debug */,
+				39D8005428300E4000C729C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		39793EA9283241BA00F0EAE7 /* XCRemoteSwiftPackageReference "CollectionViewPagingLayout" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/amirdew/CollectionViewPagingLayout.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		39793EAA283241BA00F0EAE7 /* CollectionViewPagingLayout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 39793EA9283241BA00F0EAE7 /* XCRemoteSwiftPackageReference "CollectionViewPagingLayout" */;
+			productName = CollectionViewPagingLayout;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 39D8003C28300E3C00C729C3 /* Project object */;
+}
